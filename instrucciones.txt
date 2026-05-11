@@ -1,0 +1,20 @@
+INSTRUCCIONES DE USO - PREDICCIÓN DE BITCOIN EN STREAMING
+
+Para ejecutar correctamente este proyecto, sigue estos pasos en orden estricto:
+
+PASO 1: INICIAR EL PUENTE DE DATOS (WEBSOCKET)
+- Abre el archivo "bridgeStreaming.py".
+- Ejecútalo en una terminal dedicada.
+- Este script genera un puerto que habilita la lectura de datos de Binance hacia Spark.
+
+PASO 2: EJECUTAR EL NOTEBOOK Y EL STREAMING
+- Abre el archivo principal "Notebook.ipynb"
+- Ejecuta las celdas previas de obtención de datos y modelado.
+- Una vez llegues al apartado "## 9. Comportamiento del modelo en streaming real", ejecuta las 3 celdas de ese apartado.
+
+PASO 3: LANZAR EL DASHBOARD
+- Abre una terminal totalmente nueva.
+- Navega hasta la misma carpeta donde se encuentran todos estos archivos.
+- Ejecuta el siguiente comando para lanzar la interfaz gráfica:
+  streamlit run app.py
+- Se abrirá una ventana en tu navegador mostrando las predicciones.
